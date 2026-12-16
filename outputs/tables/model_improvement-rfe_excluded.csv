@@ -1,0 +1,15 @@
+,Excluded_Feature
+0,perimeter_worst
+1,area_se
+2,fractal_dimension_worst
+3,radius_se
+4,compactness_se
+5,perimeter_mean
+6,symmetry_se
+7,fractal_dimension_mean
+8,concavity_se
+9,concave points_se
+10,smoothness_se
+11,area_mean
+12,area_worst
+13,fractal_dimension_se
